@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it using the information below.
+  Si utilizas este software, cítalo usando la siguiente información.
+title: Blender WebAR MindAR Exporter
+type: software
+authors:
+  - family-names: Reina
+    given-names: Carlos
+version: 2.1.0
+date-released: 2026-07-20
+repository-code: "REEMPLAZAR_CON_URL_DEL_REPOSITORIO"
+url: "https://blog.realidad-aumentada.com.co/"
+license: GPL-3.0
+keywords:
+  - Blender
+  - WebAR
+  - MindAR
+  - A-Frame
+  - augmented reality
+  - Python
+  - GLB
